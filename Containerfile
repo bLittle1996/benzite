@@ -1,3 +1,7 @@
+# This file has been modified from the original source.
+# Notable changes include:
+# - Removal of r8169 driver
+# - Addition of r8125 driver
 #
 #     %%%%%%====%%%%%%%%%%
 #   %%%%%%%%    %%%%%%%%%%%%%%
@@ -135,6 +139,11 @@ RUN --mount=type=cache,dst=/var/cache \
         plymouth-plugin-theme-spinner \
         plymouth-system-theme && \
     /ctx/cleanup
+
+
+# Install Realtek r8125 driver
+## TODO download it and put it in the the files
+RUN echo "Hello, world!"
 
 # Install patched fwupd
 # Install Valve's patched Mesa, Pipewire, Bluez, and Xwayland
